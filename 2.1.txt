@@ -1,0 +1,5 @@
+1.
+-Brak możliwości używania JSX bez transformatora — w przeglądarce musimy pisać React.createElement zamiast wygodnego JSX.
+-Brak menedżera pakietów — nie możemy łatwo dodawać bibliotek trzecich, aktualizować wersji ani zarządzać zależnościami. 
+-Nie ma hot–reload — każda zmiana w kodzie wymaga ręcznego odświeżenia strony. Przy pracy nad dużą aplikacją to ogromna strata czasu. 
+Hot reload (przeładowywanie na gorąco) to funkcja pozwalająca na wprowadzanie zmian w kodzie źródłowym i natychmiastowe ich aplikowanie w działającej aplikacji, bez konieczności jej zatrzymywania, ponownego kompilowania czy restartowania. ułatwia bo nie przeszkadza :)

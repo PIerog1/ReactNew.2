@@ -1,0 +1,11 @@
+1.
+import ReactDOM from 'react–dom/client'  - importuje bibliotekę react dom
+import App from './App.jsx' - importuje komponent app z pliku app.jsx
+
+ReactDOM.createRoot(document.getElementById('root')).render( - wyszukuje i tworzy element z rootem i robi z tego taki korzen aplikacji
+  .render(...) — renderuje do tego roota komponent, który podajemy 
+<React.StrictMode> -Pomaga znaleźć błędy w kodzie
+<App /> nasz komponent
+2.Funkcja ReactDOM.createRoot potrzebuje elementu div id="root", aby wskazać Reactowi fizyczne miejsce w przeglądarce
+3<React.StrictMode> -Pomaga znaleźć błędy w kodzie otacza app żeby pokazac nam błędy w naszym komponencie
+
